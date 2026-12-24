@@ -6,8 +6,9 @@ Showjumping, with the reins in your hands. Ride 100 courses at ten shows, from a
 
 **Play:** open https://sebharmsworth.github.io/four-faults-vr/ in your headset's browser and press Play in VR. It also plays on a phone, tablet or computer. This is an early trial.
 
-- Pull a trigger for more canter. Bring both hands back to slow down.
-- Bring one hand back to turn that way. A thumbstick works too.
+- Rest your hands in front of you, or in your lap, to take the reins. Hold a trigger to canter on, and to go faster.
+- Pull one hand back to turn that way. Pull both back to slow down and stop. A thumbstick does the same.
+- Feel the horse's mouth through each controller. You can turn that off under Comfort.
 - The horse takes off by itself. Meet the fence straight, and lean forward as it jumps.
 - B or Y opens the menu, with the shows, comfort settings, sound and Leave VR. Press a thumbstick in to mute.
 - Sit or stand with room for your arms, and wear the wrist straps.
