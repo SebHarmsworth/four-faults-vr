@@ -9,7 +9,8 @@ Showjumping, with the reins in your hands. Ride 100 courses at ten shows, from a
 - Rest your hands in front of you, or in your lap, to take the reins. Hold a trigger to canter on, and to go faster.
 - Pull one hand back to turn that way. Pull both back to slow down and stop. A thumbstick does the same.
 - Feel the horse's mouth through each controller. You can turn that off under Comfort.
-- The horse takes off by itself. Meet the fence straight, and lean forward as it jumps.
+- To shorten the reins, squeeze a grip, slide that hand forward along the rein, and let go. Hold X or A to let them out.
+- The horse takes off by itself. Meet the fence straight. As it jumps, lean forward and move both hands up its neck.
 - B or Y opens the menu, with the shows, comfort settings, sound and Leave VR. Press a thumbstick in to mute.
 - Sit or stand with room for your arms, and wear the wrist straps.
 
